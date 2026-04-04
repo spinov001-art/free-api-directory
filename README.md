@@ -133,7 +133,7 @@ Know a free API that's missing? Open an issue or PR!
 - [17 Python API Toolkits](https://github.com/spinov001-art) — Ready-to-use code
 - [Web Scraping Cheatsheet](https://github.com/spinov001-art/web-scraping-cheatsheet) — Scraping reference
 - [77 Web Scrapers on Apify](https://apify.com/knotless_cadence) — Production scrapers
-- [470+ Dev.to Articles](https://dev.to/0012303) — API tutorials
+- [Portfolio](https://github.com/spinov001-art) — API tutorials
 
 ## License
 
